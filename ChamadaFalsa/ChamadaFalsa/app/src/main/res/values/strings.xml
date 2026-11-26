@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chamada Falsa</string>
+    <!-- Nome da conta que o marcador pode mostrar (ex. "via Telemóvel"). Muda à vontade. -->
+    <string name="account_label">Telemóvel</string>
+
+    <string name="label_caller">Quem te vai ligar</string>
+    <string name="hint_caller">Ex.: Mãe, 912345678</string>
+    <string name="tip_caller">Só número → o telemóvel mostra o contacto se existir na agenda. Só nome → aparece o nome. "Nome, número" → ambos.</string>
+    <string name="label_seconds">Segundos até a chamada</string>
+    <string name="start">Agendar chamada</string>
+    <string name="cancel">Cancelar</string>
+    <string name="cancelled">Chamada cancelada</string>
+    <string name="scheduled">Chamada agendada para daqui a %d s</string>
+
+    <string name="label_setup">Configuração (uma vez)</string>
+    <string name="status_on">✔ Conta de chamadas ativa</string>
+    <string name="status_off">✖ Conta de chamadas desativada — ativa-a abaixo</string>
+    <string name="status_unknown">? Não foi possível verificar a conta de chamadas (experimenta com 3 s)</string>
+    <string name="open_accounts">Ativar conta de chamadas</string>
+    <string name="open_app_info">Definições da app (bateria / arranque automático)</string>
+    <string name="help">1) Toca em "Ativar conta de chamadas" e liga "Chamada Falsa" / "Telemóvel" na lista de contas.\n2) Nos Redmi: Definições da app → Poupança de bateria → "Sem restrições" e liga o Arranque automático.\n3) Escreve o contacto, os segundos e agenda. Podes bloquear o ecrã.\n\nA chamada aparece no ecrã de chamadas do próprio telemóvel. Atender só abre a chamada (sem som do outro lado); desliga normalmente.</string>
+
+    <string name="notif_title">Chamada agendada</string>
+    <string name="notif_text">Faltam %d s</string>
+    <string name="ch_timer">Contagem decrescente</string>
+    <string name="ch_error">Erros</string>
+
+    <string name="err_empty">Escreve um nome ou número</string>
+    <string name="err_account">A conta de chamadas da app não está ativa. Abre a app e toca em "Ativar conta de chamadas".</string>
+    <string name="err_generic">O sistema recusou a chamada: %s</string>
+    <string name="err_no_accounts_screen">Este telemóvel não abriu o ecrã de contas. Procura "Contas de chamadas" nas Definições.</string>
+</resources>
