@@ -16,7 +16,7 @@
     <string name="label_setup">Configuração (uma vez)</string>
     <string name="status_on">✔ Conta de chamadas ativa</string>
     <string name="status_off">✖ Conta de chamadas desativada — ativa-a abaixo</string>
-    <string name="status_unknown">? Não foi possível verificar a conta de chamadas (experimenta com 3 s)</string>
+    <string name="status_unknown">\? Não foi possível verificar a conta de chamadas (experimenta com 3 s)</string>
     <string name="open_accounts">Ativar conta de chamadas</string>
     <string name="open_app_info">Definições da app (bateria / arranque automático)</string>
     <string name="help">1) Toca em "Ativar conta de chamadas" e liga "Chamada Falsa" / "Telemóvel" na lista de contas.\n2) Nos Redmi: Definições da app → Poupança de bateria → "Sem restrições" e liga o Arranque automático.\n3) Escreve o contacto, os segundos e agenda. Podes bloquear o ecrã.\n\nA chamada aparece no ecrã de chamadas do próprio telemóvel. Atender só abre a chamada (sem som do outro lado); desliga normalmente.</string>
